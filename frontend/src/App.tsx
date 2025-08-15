@@ -1,18 +1,22 @@
-import assets from "./assets/assets"
-import RadiusOnScroll from "./components/Cards/RadiusOnScroll"
 
+import knobData from "./types/Buttons/IOKnob.json";
 
-function App() {
-
-
-  return (
-    <div className="h-[800vh] bg-gray-100 p-10">
-      <RadiusOnScroll
-        src={assets.image}
-        className="max-w-2xl mx-auto"
-      />
-    </div>
-  )
+// Define the type of a knob variant based on your JSON
+interface KnobVariant extends IOKnobProps {
+  id: number;
+  name: string;
 }
 
-export default App
+const knob: KnobVariant[] = knobData as KnobVariant[];
+
+function App() {
+  
+
+  return (
+    <div className="h-[2000vh] p-10 flex flex-col gap-8">
+      
+    </div>
+  );
+}
+
+export default App;

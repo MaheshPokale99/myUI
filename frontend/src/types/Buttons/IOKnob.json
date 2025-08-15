@@ -1,0 +1,190 @@
+[
+  {
+    "id": 1,
+    "name": "Default",
+    "size": 50
+  },
+  {
+    "id": 2,
+    "name": "Green Gradient Knob",
+    "size": 50,
+    "colorOff": "#DDEEDC",
+    "colorOn": "#4CAF50",
+    "knobFrom": "#F0FFF0",
+    "knobTo": "#E6FFE6"
+  },
+  {
+    "id": 3,
+    "name": "Blue Glow",
+    "size": 50,
+    "colorOff": "#E3F2FD",
+    "colorOn": "#2196F3",
+    "knobFrom": "#E0F7FA",
+    "knobTo": "#B3E5FC",
+    "className": "shadow-lg"
+  },
+  {
+    "id": 4,
+    "name": "Red Ring",
+    "size": 50,
+    "colorOff": "#FDE0E0",
+    "colorOn": "#F44336",
+    "knobFrom": "#FFE5E5",
+    "knobTo": "#FFCCCC",
+    "className": "ring-4 ring-white"
+  },
+  {
+    "id": 5,
+    "name": "Dark Mode",
+    "size": 50,
+    "colorOff": "#444",
+    "colorOn": "#FFD700",
+    "knobFrom": "#555",
+    "knobTo": "#777"
+  },
+  {
+    "id": 6,
+    "name": "Flat Knob",
+    "size": 50,
+    "colorOff": "#EEE",
+    "colorOn": "#FF8C00",
+    "knobFrom": "#EEE",
+    "knobTo": "#EEE"
+  },
+  {
+    "id": 7,
+    "name": "Inner Ring Animation",
+    "size": 50,
+    "colorOff": "#F0F0F0",
+    "colorOn": "#00BCD4",
+    "knobFrom": "#E0F7FA",
+    "knobTo": "#B2EBF2",
+    "className": "ring-2 ring-white"
+  },
+  {
+    "id": 8,
+    "name": "Neon Glow",
+    "size": 50,
+    "colorOff": "#222",
+    "colorOn": "#0FF",
+    "knobFrom": "#0FF",
+    "knobTo": "#0AA",
+    "className": "shadow-[0_0_15px_rgba(0,255,255,0.7)]"
+  },
+  {
+    "id": 9,
+    "name": "Purple Gradient Knob",
+    "size": 50,
+    "colorOff": "#EEE",
+    "colorOn": "#673AB7",
+    "knobFrom": "#D1C4E9",
+    "knobTo": "#B39DDB"
+  },
+  {
+    "id": 10,
+    "name": "Orange Glow",
+    "size": 50,
+    "colorOff": "#F5F5F5",
+    "colorOn": "#FF9800",
+    "knobFrom": "#FFE0B2",
+    "knobTo": "#FFCC80",
+    "className": "shadow-lg"
+  },
+  {
+    "id": 11,
+    "name": "Pink Gradient",
+    "size": 50,
+    "colorOff": "#FFDDE6",
+    "colorOn": "#E91E63",
+    "knobFrom": "#FFCDD2",
+    "knobTo": "#F8BBD0"
+  },
+  {
+    "id": 12,
+    "name": "Cyan Neon",
+    "size": 50,
+    "colorOff": "#E0F7FA",
+    "colorOn": "#00BCD4",
+    "knobFrom": "#B2EBF2",
+    "knobTo": "#80DEEA",
+    "className": "shadow-[0_0_12px_rgba(0,188,212,0.7)]"
+  },
+  {
+    "id": 13,
+    "name": "Lime Glow",
+    "size": 50,
+    "colorOff": "#F0F4C3",
+    "colorOn": "#CDDC39",
+    "knobFrom": "#E6EE9C",
+    "knobTo": "#DCE775",
+    "className": "shadow-[0_0_10px_rgba(205,220,57,0.7)]"
+  },
+  {
+    "id": 14,
+    "name": "Teal Flat",
+    "size": 50,
+    "colorOff": "#B2DFDB",
+    "colorOn": "#009688",
+    "knobFrom": "#80CBC4",
+    "knobTo": "#4DB6AC"
+  },
+  {
+    "id": 15,
+    "name": "Amber Glow",
+    "size": 50,
+    "colorOff": "#FFF8E1",
+    "colorOn": "#FFC107",
+    "knobFrom": "#FFE082",
+    "knobTo": "#FFD54F",
+    "className": "shadow-[0_0_12px_rgba(255,193,7,0.7)]"
+  },
+  {
+    "id": 16,
+    "name": "Deep Purple Neon",
+    "size": 50,
+    "colorOff": "#EDE7F6",
+    "colorOn": "#673AB7",
+    "knobFrom": "#D1C4E9",
+    "knobTo": "#B39DDB",
+    "className": "shadow-[0_0_15px_rgba(103,58,183,0.7)]"
+  },
+  {
+    "id": 17,
+    "name": "Grey Minimal",
+    "size": 50,
+    "colorOff": "#E0E0E0",
+    "colorOn": "#9E9E9E",
+    "knobFrom": "#F5F5F5",
+    "knobTo": "#BDBDBD"
+  },
+  {
+    "id": 18,
+    "name": "Lime Purple Mix",
+    "size": 50,
+    "colorOff": "#F0F0F0",
+    "colorOn": "#8E24AA",
+    "knobFrom": "#D1C4E9",
+    "knobTo": "#CE93D8",
+    "className": "shadow-lg"
+  },
+  {
+    "id": 19,
+    "name": "Pink Neon",
+    "size": 50,
+    "colorOff": "#FCE4EC",
+    "colorOn": "#E91E63",
+    "knobFrom": "#F8BBD0",
+    "knobTo": "#F48FB1",
+    "className": "shadow-[0_0_15px_rgba(233,30,99,0.7)]"
+  },
+  {
+    "id": 20,
+    "name": "Blue-Orange Gradient",
+    "size": 50,
+    "colorOff": "#E3F2FD",
+    "colorOn": "#FF9800",
+    "knobFrom": "#BBDEFB",
+    "knobTo": "#FFCC80",
+    "className": "shadow-lg"
+  }
+]
