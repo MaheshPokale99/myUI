@@ -45,7 +45,7 @@ const RadiusOnScroll: React.FC<RadiusOnScrollProps> = ({
         padding,
         width,
       }}
-      onScroll={width=width}
+     
       className={`overflow-hidden flex justify-center items-center ${className}`}
     >
       <motion.img
