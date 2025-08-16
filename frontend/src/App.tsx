@@ -15,12 +15,10 @@ export default function App() {
       <Dock
         items={items}
         height={80}
-        iconSize={75}
         backgroundColor="#1F1F1F"
         borderColor="#333"
         borderRadius={20}
         gap={2}
-        maxScale={1.6}
       />
     </div>
   )
